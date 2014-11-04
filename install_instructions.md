@@ -32,6 +32,7 @@ Create and initialize DB tables:
 
 ```
 # php artisan migrate
+# php artisan db:seed
 ```
 
 Done!
