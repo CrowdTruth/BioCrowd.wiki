@@ -40,13 +40,13 @@ Note: if you already have an existing schema and only want to clear the database
 php artisan migrate:refresh. --seed
 ```
 
-You can create games from a [games CSV file](games_csv) with the following artisan command:
+You can create games from a [games CSV file](Games CSV) with the following artisan command:
 
 ```
 # php artisan csvseed:games samples/games.csv
 ```
 
-You can create campaigns from a [campaigns CSV file](campaigns_csv) with the following artisan command:
+You can create campaigns from a [campaigns CSV file](Campaigns CSV) with the following artisan command:
 
 ```
 # php artisan csvseed:campaigns samples/campaigns.csv
