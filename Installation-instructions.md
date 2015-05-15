@@ -46,7 +46,7 @@ You can create games from a [games CSV file](games_csv) with the following artis
 # php artisan csvseed:games samples/games.csv
 ```
 
-You can create campaigns from a campaigns CSV file with the following artisan command:
+You can create campaigns from a [campaigns CSV file](campaigns_csv) with the following artisan command:
 
 ```
 # php artisan csvseed:campaigns samples/campaigns.csv
