@@ -31,8 +31,25 @@ Update your *app/config/database.php* to have the right database user/password/s
 Create and initialize DB tables:
 
 ```
-# php artisan migrate
-# php artisan db:seed
+# php artisan migrate --seed
+```
+
+Note: if you already have an existing schema and only want to clear the database, use:
+
+```
+php artisan migrate:refresh. --seed
+```
+
+You can create games from a [games CSV file](games_csv) with the following artisan command:
+
+```
+# php artisan csvseed:games samples/games.csv
+```
+
+You can create campaigns from a campaigns CSV file with the following artisan command:
+
+```
+# php artisan csvseed:campaigns samples/campaigns.csv
 ```
 
 Done!
