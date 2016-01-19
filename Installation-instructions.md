@@ -2,11 +2,11 @@ These instructions are mostly what you need to do to get your onw installation o
 
 ```
 # cd where_your_web_server_can_see_it
-# git clone https://github.com/CrowdTruth/DrDetective.git
+# git clone https://github.com/CrowdTruth/BioCrowd.git
 # cd DrDetective
 ```
 
-Point your webserver to serve pages from *where_your_web_server_can_see_it/DrDetective/public*
+Point your webserver to serve pages from *where_your_web_server_can_see_it/BioCrowd/public*
 (Also assuming you have laravel composer)
 
 ```
