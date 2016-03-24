@@ -3,7 +3,9 @@ Before you can use the API that connects BioCrowd to CrowdTruth, BioCrowd needs 
 In your biocrowd installation, edit *app/config/webhook.php*.
 
 return array(
+
     'URL' => 'http://<your-crowdtruth-url>/game/detective/',
+
 );
 
 Set the URL to the location where your CrowdTruth instance is installed, for example *http://crowdtruth/game/detective/*.
